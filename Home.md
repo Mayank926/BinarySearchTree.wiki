@@ -28,3 +28,9 @@ Find the leftmost node in left subtree.
 See if the right of this node is pointing to the current node itself. If yes, break this right link and **_move towards the right_** child of the current node.
 
 If no, create a pointer from this node to current node and then **_move to the left child_** of the current node
+
+
+## Balanced BST
+
+A BST where difference between height of 2 subtrees of any node, is either 1, -1 or 0
+If already a BST given, then we can generate the Inorder sequence of tree and then use it to create the Balanced BST
